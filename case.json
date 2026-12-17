@@ -1,0 +1,18 @@
+[
+  "Production planning and margin",
+  "Compare plant stock with bill-of-material demand, calculate replenishment and post the simulated sale only when supply covers the order.",
+  [
+    "orders",
+    "units_per_order",
+    "components_in_stock",
+    "unit_cost",
+    "sale_price"
+  ],
+  [
+    100,
+    3,
+    270,
+    10,
+    50
+  ]
+]
